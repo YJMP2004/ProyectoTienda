@@ -1,0 +1,47 @@
+cd backend
+node index.js
+cd frontend
+node server.js
+ npm run dev
+productos.
+http://localhost:5000/api/productos
+{
+        "nombre": "Bermudas",
+        "descripcion": "NEW",
+        "precio": "19.99",
+        "stock": 30
+    }
+usuario
+http://localhost:5000/api/usuarios
+{
+  "nombre": "Ricardo Rodriguez",
+  "email": "ricardo@gmail.com",
+  "password": "123"
+}
+clientes
+http://localhost:5000/api/clientes
+{
+  "nombre": "luis",
+  "cedula": "234",
+  "direccion": "megia",
+  "telefono": "234"
+}
+
+ventas
+http://localhost:5000/api/ventas
+ {
+  "id_cliente": "3",
+  "id_producto": "3",
+  "antidad": "3"
+}
+
+nodemon observa los archivos de tu proyecto y reinicia 
+--Raiz--
+npm install --save-dev nodemon
+--global--
+npm install -g nodemon
+
+--packege.json--
+"scripts": {
+  "start": "nodemon index.js"
+}
